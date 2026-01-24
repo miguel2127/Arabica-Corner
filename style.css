@@ -212,6 +212,7 @@ img {
         width: 100%;
         left: 0;
         background-color: var(--clr--tertiary);
+        padding: 0 1rem;
         z-index: 999;
     }
 
@@ -231,7 +232,7 @@ img {
         padding: 3rem;
         top: 0;
         z-index: 99;
-        margin-top: 11rem;
+        margin-top: 7rem;
         right: -100%;
         transition: all 0.5s ease;
         align-items: flex-start;
@@ -341,36 +342,34 @@ img {
   /* Mobile Responsive Footer */
 @media screen and (max-width: 520px) {
   .footer {
-    padding: 2rem 1rem; /* smaller padding on mobile */
+    padding: 2rem 1rem; 
   }
 
   .footer .footer_wrapper {
-    gap: 1rem; /* reduce spacing */
-  }
-
+    gap: 1rem; 
+    }
   .footer .footer_wrapper p:last-of-type {
-    font-size: 1rem; /* smaller font for mobile */
-  }
+    font-size: 1rem; 
 
   .footer .footer_wrapper p {
     font-size: 0.8rem;
   }
 
   .footer .footer_social {
-    gap: 0.5rem; /* smaller space between icons */
+    gap: 0.5rem; 
   }
 
   .footer .footer_social li a {
-    width: 36px;   /* smaller buttons for mobile */
+    width: 36px;   
     height: 36px;
     font-size: 1rem;
   }
 
   .footer::before {
-    width: 90%; /* line stretches less on mobile */
+    width: 90%; 
   }
 }
-
+}
 /*----------Starter-----------*/
 .hero {
   position: relative;
