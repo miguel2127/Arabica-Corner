@@ -577,7 +577,7 @@ img {
     padding: 4rem 0 5rem 0;
     background-color: var(--clr--dark);
 }
-/* Test */
+
 .Menu_order .menu_title {
     text-align: center;
     font-size: 2.5rem;
@@ -597,7 +597,7 @@ img {
     border: none;
     background: none;
     border-bottom: 2px solid transparent;
-    font-size: 1.2rem;
+    font-size: 1.8rem;
     cursor: pointer;
     color: var(--clr--light);
     transition: all 0.3s;

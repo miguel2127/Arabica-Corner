@@ -9,3 +9,18 @@ toggleMenu.addEventListener("click", () => {
 
 });
 
+const tabButtons = document.querySelectorAll(".tab_btn");
+const tabContents = document.querySelectorAll(".tab_content");
+
+tabButtons.forEach(button => {
+  button.addEventListener("click", () => {
+    tabButtons.forEach(btn => btn.classList.remove("active"));
+
+    tabContents.forEach(content => content.classList.remove("active"));
+
+    button.classList.add("active");
+
+    const target = button.dataset.tab;
+    document.getElementById(target).classList.add("active");
+  });
+});
