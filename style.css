@@ -460,6 +460,47 @@ img {
   opacity: 0.85;
 }
 
+@media screen and (max-width: 520px) {
+
+  .hero {
+    height: 50vh;
+  }
+
+  .hero .hero-text {
+    padding: 0 1rem;
+  }
+
+  .hero .hero-text h1 {
+    font-size: 1.8rem;
+    line-height: 1.2;
+  }
+
+  .hero .hero-text p {
+    font-size: 0.9rem;
+    margin: 0.5rem 0 1rem 0;
+  }
+
+  .hero .Starter_Button button {
+    padding: 6px 18px;
+    font-size: 0.85rem;
+  }
+
+  .hours {
+    padding: 3rem 1rem;
+  }
+
+  .hours h1,
+  .hours h2,
+  .hours p {
+    font-size: 1.5rem;
+  }
+
+  .hours .hours {
+    padding: 2rem;
+    max-width: 90%;
+  }
+}
+
 
 /* HOURS */
 .hours {
@@ -489,6 +530,34 @@ img {
   padding: 3rem;
   max-width: 600px;
   margin: auto;
+}
+
+@media screen and (max-width: 520px) {
+
+  .hours {
+    padding: 3rem 1rem;
+  }
+
+  .hours h1,
+  .hours h2,
+  .hours p {
+    font-size: 1.2rem; 
+    font-weight: 700;
+  }
+
+  .hours .hours {
+    padding: 2rem;       
+    max-width: 90%;    
+    margin: 0 auto;      
+  }
+
+  .hours .hours img {
+    height: auto;
+  }
+
+  .hours-text .container {
+    padding: 0 1rem;     
+  }
 }
 
 /* CARDS */
@@ -543,6 +612,20 @@ img {
   background: rgba(0, 0, 0, 0.35);
 }
 
+@media screen and (max-width: 520px) {
+  .cards .picture-cards {
+    grid-template-columns: 1fr; 
+    gap: 1.5rem;
+  }
+
+  .card .card-text {
+    font-size: 1rem; 
+    padding: 0 0.5rem;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+}
 
 
 
