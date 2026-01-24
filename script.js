@@ -9,6 +9,12 @@ toggleMenu.addEventListener("click", () => {
 
 });
 
+backdrop.addEventListener("click", () => {
+  toggle.classList.remove("open");
+  nav.classList.remove("open");
+  backdrop.classList.remove("open");
+});
+
 const tabButtons = document.querySelectorAll(".tab_btn");
 const tabContents = document.querySelectorAll(".tab_content");
 

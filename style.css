@@ -210,16 +210,28 @@ img {
     .header{
         position: fixed;
         width: 100%;
-        left: 0;
+        right: 0;
         background-color: var(--clr--tertiary);
-        padding: 0 1rem;
         z-index: 999;
     }
+
+    .header .header_wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    }
+
 
     .header .toggle_menu{
         display: flex;
         flex-direction: column;
-        gap: 0.5rem;
+        order: 1;
+        gap: 0.4rem;
+        cursor: pointer;
+        position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
     }
 
     .header .header_nav {
@@ -233,13 +245,40 @@ img {
         top: 0;
         z-index: 99;
         margin-top: 7rem;
-        right: -100%;
+        order: 3;
+        left: -100%;
         transition: all 0.5s ease;
         align-items: flex-start;
     }
 
+    .header .brand_text{
+        font-size: 0.9rem;
+        font-weight: 600;
+        letter-spacing: 1px;
+        color: #000;
+        white-space: nowrap;
+    }
+
+    .header .branding{
+        order: 2;
+    }
+
+    .header .branding a{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    }
+
+    .header .branding img{
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    }
+
+
     .header .header_nav.open {
-        right: 0;
+        left: 0;
     }
 
     .header .toggle_menu.open span:first-child{
