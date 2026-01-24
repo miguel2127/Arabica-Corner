@@ -467,26 +467,26 @@ img {
   }
 
   .hero .hero-text {
-    padding: 0 1rem;
+    padding: 0 0.5rem;
   }
 
   .hero .hero-text h1 {
-    font-size: 1.8rem;
-    line-height: 1.2;
+    font-size: 3rem;
+    line-height: 1;
   }
 
   .hero .hero-text p {
-    font-size: 0.9rem;
+    font-size: 1rem;
     margin: 0.5rem 0 1rem 0;
   }
 
   .hero .Starter_Button button {
     padding: 6px 18px;
-    font-size: 0.85rem;
+    font-size: 1.5rem;
   }
 
   .hours {
-    padding: 3rem 1rem;
+    padding: 1rem 1rem;
   }
 
   .hours h1,
@@ -496,7 +496,7 @@ img {
   }
 
   .hours .hours {
-    padding: 2rem;
+    padding: 1rem;
     max-width: 90%;
   }
 }
@@ -535,14 +535,17 @@ img {
 @media screen and (max-width: 520px) {
 
   .hours {
+    display: flex;
     padding: 3rem 1rem;
+    justify-content: center;
+    align-items: center;
   }
 
   .hours h1,
   .hours h2,
   .hours p {
-    font-size: 1.2rem; 
-    font-weight: 700;
+    font-size: 2rem; 
+    font-weight: 1000;
   }
 
   .hours .hours {
@@ -613,19 +616,44 @@ img {
 }
 
 @media screen and (max-width: 520px) {
+
+    .card{
+        display: flex;
+        position: relative;
+        height: 10rem; /* uniform height */
+        width: 100%;   /* full width of column */
+        border-radius: 12px;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+  }
+    }
+
   .cards .picture-cards {
-    grid-template-columns: 1fr; 
-    gap: 1.5rem;
+        grid-template-columns: 1fr 1fr 1fr; 
+        gap: 1rem;
+  }
+
+  .card .cards img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
   }
 
   .card .card-text {
-    font-size: 1rem; 
-    padding: 0 0.5rem;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 0.95rem;
+        font-weight: 600;
+        text-align: center;
+        padding: 0 0.5rem;
+        color: white;
   }
-}
+
 
 
 
