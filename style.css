@@ -896,18 +896,16 @@ img {
 
 @media screen and (max-width: 520px) {
 
-  /* SECTION PADDING */
   .Menu_order {
+    display: flex;
     padding: 2.5rem 1rem 3rem;
   }
 
-  /* TITLE */
   .Menu_order .menu_title {
-    font-size: 1.8rem;
+    font-size: 2rem;
     margin-bottom: 1.5rem;
   }
 
-  /* TABS */
   .Menu_order .menu_tabs {
     flex-wrap: wrap;
     gap: 0.5rem;
@@ -915,27 +913,29 @@ img {
   }
 
   .Menu_order .tab_btn {
-    font-size: 0.9rem;
+    font-size: 1.3rem;
     padding: 0.4rem 0.8rem;
   }
 
-  /* GRID */
   .Menu_order .menu_grid {
-    grid-template-columns: repeat(2, 1fr); /* 2 cards per row */
+    grid-template-columns: 1fr 1fr; 
     gap: 1rem;
     padding: 0 0.5rem;
   }
 
-  /* MENU CARD */
   .Menu_order .menu_card {
     padding: 0.8rem;
     border-radius: 12px;
+    
   }
 
   .Menu_order .menu_card img {
-    width: 110px;
-    height: 110px;
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 180px;
     margin-bottom: 0.6rem;
+    object-fit: cover;
   }
 
   .Menu_order .menu_card h4 {
@@ -946,10 +946,9 @@ img {
     font-size: 0.8rem;
   }
 
-  /* FOOD SECTION TITLES */
   .Menu_order .meal {
     grid-column: 1 / -1;
-    font-size: 1.2rem;
+    font-size: 3rem;
     margin: 1.5rem 0 0.5rem;
     text-align: center;
   }
@@ -1013,7 +1012,6 @@ img {
     margin-bottom: 1rem;
 }
 
-/* TESTIMONIAL SECTION */
 .about.testimonials {
     background-color: var(--clr--dark);
     color: var(--clr--light);
