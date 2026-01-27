@@ -981,26 +981,36 @@ img {
 .about .about-wrapper {
     display: flex;
     flex-wrap: wrap;
-    gap: 2rem;
+    gap: 3rem;
     align-items: flex-start;
-    margin-bottom: 4rem;
+    margin-top: 0em;
+    margin-bottom: 5em;
 }
 
 /* IMAGES ON LEFT */
 .about .about-images {
-    flex: 1 1 350px;
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1rem;
+    display: flex;
+    gap: 2em;
+    width: 50%;
+    align-items: center;
 }
 
-.about.about-images img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 12px;
+.first-image{
+  display: flex;
+  flex-direction: column;
+  gap: 2em;
+}
+
+.about-images .first-image img {
+    width: 600px;
+    border-radius: 16px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.1);
     transition: transform 0.3s ease;
+}
+
+.second-image img {
+  width: 700px;
+  border-radius: 16px;
 }
 
 .about .about-images img:hover {
@@ -1012,38 +1022,45 @@ img {
     flex: 1 1 500px;
 }
 
-.about .about-content .logo {
-    font-size: 2.2rem;
-    font-weight: 700;
-    color: var(--clr--dark);
-    margin-bottom: 1.5rem;
+.about-content .logo {
+  margin-top: 0em;
+}
+.about-content .logo img {
+  object-fit: cover;
+  width: 50em;
+  height: 20em;
 }
 
-.about.about-content p {
-    font-size: 1rem;
+.about-content p {
+    font-size: 2.3rem;
     line-height: 1.6;
     color: var(--clr--dark);
     margin-bottom: 1rem;
 }
 
-.about.testimonials {
-    background-color: var(--clr--dark);
-    color: var(--clr--light);
-    padding: 4rem 2rem;
-    text-align: center;
+.about .testimonials {
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 5em;
+    height: 50em;
 }
 
-.about .testimonials h2 {
-    font-size: 2rem;
-    margin-bottom: 3rem;
+.testimonials .testi h2{
+    text-align: center;
+    font-size: 4rem;
+    margin-top: 2em;
+    margin-bottom: 25rem;
 }
 
 /* TESTIMONIAL CARDS */
-.about.testimonial-wrapper {
+.about .testimonial-wrapper {
     display: flex;
-    gap: 2rem;
+    flex-direction: row;
     justify-content: center;
-    flex-wrap: wrap;
+    align-items: center;
+    gap: 2rem;
 }
 
 .about.testimonial {
