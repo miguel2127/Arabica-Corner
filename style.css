@@ -175,7 +175,7 @@ img {
     .header .header_nav {
         position: fixed;
         top: 0;
-        left: -100%;
+        right: -100%;
         width: 55%;
         height: 100vh;
         background-color: var(--clr--tertiary);
@@ -190,7 +190,7 @@ img {
     }
 
     .header .header_nav.open {
-        left: 0;
+        right: 0;
     }
 
     .header .branding img {
@@ -670,10 +670,9 @@ img {
     color: var(--clr--secondary);
     font-size: 1.4rem;
     font-weight: 600;
-    margin-top: auto; /* Pushes price to bottom */
+    margin-top: auto; 
 }
 
-/* Category Separators */
 .Menu_order .meal {
     grid-column: 1/-1;
     font-size: 2.2rem;
@@ -693,12 +692,12 @@ img {
     background: rgba(255,255,255,0.1);
 }
 .Menu_order .menu_card {
-  display: grid; /* <-- important */
-  grid-template-columns: 96px 1fr 96px; /* image | content | price */
+  display: grid; 
+  grid-template-columns: 96px 1fr 96px; 
   grid-auto-rows: min-content;
   gap: 0.9rem;
   align-items: center;
-  text-align: left; /* ensure text is left-aligned in the middle column */
+  text-align: left; 
   padding: 1.15rem;
   border-radius: 1rem;
   background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
@@ -708,10 +707,9 @@ img {
   overflow: hidden;
 }
 
-/* Image goes to first column, vertically centered */
 .Menu_order .menu_card img {
   grid-column: 1 / 2;
-  grid-row: 1 / 3; /* span rows so image centers vertically with multi-row content on mobile */
+  grid-row: 1 / 3;
   width: 96px;
   height: 96px;
   border-radius: 12px;
@@ -722,7 +720,6 @@ img {
   transition: transform 0.3s ease;
 }
 
-/* Title sits in the middle column */
 .Menu_order .menu_card h4 {
   grid-column: 2 / 3;
   margin: 0;
@@ -730,12 +727,11 @@ img {
   color: var(--clr--light);
   font-weight: 700;
   line-height: 1.2;
-  white-space: nowrap;           /* keep single line on wide screens */
+  white-space: nowrap;           
   overflow: hidden;
   text-overflow: ellipsis;
 }
 
-/* Price sits in the right column and is pinned to the right */
 .Menu_order .menu_card p {
   grid-column: 3 / 4;
   margin: 0;
@@ -746,7 +742,6 @@ img {
   white-space: nowrap;
 }
 
-/* Hover lift (desktop) */
 .Menu_order .menu_card:hover {
   transform: translateY(-6px);
   box-shadow: 0 16px 36px rgba(0,0,0,0.42);
@@ -755,7 +750,6 @@ img {
 }
 .Menu_order .menu_card:hover img { transform: scale(1.03) rotate(1.5deg); }
 
-/* Tablet adjustments (<= 992px) — slightly smaller image and allow title to wrap */
 @media screen and (max-width: 992px) {
   .Menu_order .menu_grid {
     grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
@@ -765,6 +759,7 @@ img {
   .Menu_order .menu_card {
     grid-template-columns: 84px 1fr 72px;
     padding: 0.95rem;
+    height: 100px;
     border-radius: 0.9rem;
     min-height: 84px;
   }
@@ -777,7 +772,7 @@ img {
 
   .Menu_order .menu_card h4 {
     font-size: 2.5rem;
-    white-space: normal; /* allow multi-line titles on narrower screens */
+    white-space: normal; 
   }
 
   .Menu_order .menu_card p {
@@ -786,7 +781,6 @@ img {
   }
 }
 
-/* Mobile: stack price under title (<= 520px) for better readability */
 @media screen and (max-width: 520px) {
   .Menu_order {
     padding: 4rem 0 5rem;
@@ -797,10 +791,9 @@ img {
     gap: 1.3rem;
   }
 
-  /* Two-column grid: image | content; price moves to second row (under title) */
   .Menu_order .menu_card {
     grid-template-columns: 72px 1fr;
-    grid-template-rows: auto auto; /* row 1: title, row 2: price */
+    grid-template-rows: auto auto; 
     gap: 0.6rem;
     align-items: start;
     padding: 0.85rem;
@@ -809,7 +802,7 @@ img {
 
   .Menu_order .menu_card img {
     grid-column: 1 / 2;
-    grid-row: 1 / 3; /* span both rows so image stays aligned with both title and price */
+    grid-row: 1 / 3; 
     width: 72px;
     height: 72px;
     border-radius: 10px;
@@ -829,16 +822,14 @@ img {
     grid-row: 2 / 3;
     margin-top: 0.2rem;
     font-size: 1rem;
-    justify-self: start; /* left align price under the title */
+    justify-self: start;
     color: var(--clr--secondary);
     font-weight: 700;
   }
 
-  /* remove hover lift on mobile */
   .Menu_order .menu_card:hover { transform: none; box-shadow: none; }
 }
 
-/* Very small devices tweaks */
 @media screen and (max-width: 420px) {
   .Menu_order .menu_card img { width: 64px; height: 64px; }
   .Menu_order .menu_card h4 { font-size: 0.98rem; }
@@ -871,7 +862,7 @@ img {
   flex-direction: column;
   gap: 2rem;
   width: 45%;
-  margin-top: 3rem; /* Offset for dynamic look */
+  margin-top: 3rem; 
 }
 
 .about .second-image {
@@ -909,7 +900,6 @@ img {
     font-weight: 400;
 }
 
-/* Testimonials */
 .about .testimonials {
     background-color: var(--clr--dark);
     color: white;
