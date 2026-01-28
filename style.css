@@ -93,7 +93,6 @@ img {
     transition: all 0.5s ease;
 }
 
-/* Mobile Nav Overlay Style */
 .header .header_wrapper.open{
     background-color: var(--clr--primary);
     border-radius: 2rem;
@@ -133,7 +132,6 @@ img {
     font-size: 1.7rem;
     transition: all 0.5s ease;
     text-transform: uppercase;
-    letter-spacing: 1px;
 }
 
 .header .header_nav li a:hover,
@@ -574,7 +572,6 @@ img {
     margin-bottom: 5rem;
 }
 
-/* Cleaner Tab Design */
 .Menu_order .tab_btn {
     padding: 1rem 2rem;
     border: 1px solid rgba(255,255,255,0.2);
@@ -690,66 +687,157 @@ img {
     height: 1px;
     background: rgba(255,255,255,0.1);
 }
+.Menu_order .menu_card {
+  display: grid; /* <-- important */
+  grid-template-columns: 96px 1fr 96px; /* image | content | price */
+  grid-auto-rows: min-content;
+  gap: 0.9rem;
+  align-items: center;
+  text-align: left; /* ensure text is left-aligned in the middle column */
+  padding: 1.15rem;
+  border-radius: 1rem;
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.05);
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+  min-height: 96px;
+  overflow: hidden;
+}
 
-@media screen and (max-width: 768px) {
-  .Menu_order { padding-top: 4rem; }
-  
-  .Menu_order .menu_title { font-size: 3rem; margin-bottom: 2rem; }
+/* Image goes to first column, vertically centered */
+.Menu_order .menu_card img {
+  grid-column: 1 / 2;
+  grid-row: 1 / 3; /* span rows so image centers vertically with multi-row content on mobile */
+  width: 96px;
+  height: 96px;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.36);
+  display: block;
+  margin: 0;
+  transition: transform 0.3s ease;
+}
 
-  .Menu_order .menu_tabs {
-    gap: 0.8rem;
-    margin-bottom: 3rem;
-  }
-  
-  .Menu_order .tab_btn {
-      font-size: 1.2rem;
-      padding: 0.8rem 1.6rem;
-  }
+/* Title sits in the middle column */
+.Menu_order .menu_card h4 {
+  grid-column: 2 / 3;
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--clr--light);
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;           /* keep single line on wide screens */
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 
+/* Price sits in the right column and is pinned to the right */
+.Menu_order .menu_card p {
+  grid-column: 3 / 4;
+  margin: 0;
+  font-size: 1.0rem;
+  color: var(--clr--secondary);
+  font-weight: 800;
+  justify-self: end;
+  white-space: nowrap;
+}
+
+/* Hover lift (desktop) */
+.Menu_order .menu_card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px rgba(0,0,0,0.42);
+  border-color: rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.05);
+}
+.Menu_order .menu_card:hover img { transform: scale(1.03) rotate(1.5deg); }
+
+/* Tablet adjustments (<= 992px) — slightly smaller image and allow title to wrap */
+@media screen and (max-width: 992px) {
   .Menu_order .menu_grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.25rem;
   }
-  
+
   .Menu_order .menu_card {
-      padding: 1.5rem;
+    grid-template-columns: 84px 1fr 72px;
+    padding: 0.95rem;
+    border-radius: 0.9rem;
+    min-height: 84px;
   }
-  
+
   .Menu_order .menu_card img {
-      width: 110px;
-      height: 110px;
+    width: 84px;
+    height: 84px;
+    border-radius: 10px;
   }
-  
-  .Menu_order .menu_card h4 { font-size: 1.3rem; }
-  
-  .Menu_order .meal {
-      font-size: 1.8rem;
-      margin: 2rem 0 1rem;
+
+  .Menu_order .menu_card h4 {
+    font-size: 1rem;
+    white-space: normal; /* allow multi-line titles on narrower screens */
+  }
+
+  .Menu_order .menu_card p {
+    font-size: 0.98rem;
+    justify-self: end;
   }
 }
 
-@media screen and (max-width: 420px) {
-    .Menu_order .menu_grid {
-        grid-template-columns: 1fr; /* Full width cards on small phones */
-    }
-    
-    .Menu_order .menu_card {
-        flex-direction: row; /* Horizontal card layout for mobile list view */
-        text-align: left;
-        align-items: center;
-        gap: 1.5rem;
-        padding: 1.5rem;
-    }
-    
-    .Menu_order .menu_card img {
-        width: 80px;
-        height: 80px;
-        margin-bottom: 0;
-    }
+/* Mobile: stack price under title (<= 520px) for better readability */
+@media screen and (max-width: 520px) {
+  .Menu_order {
+    padding: 3rem 0 4rem;
+  }
 
-    .Menu_order .menu_card h4 {
-        margin-bottom: 0.5rem;
-    }
+  .Menu_order .menu_grid {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+
+  /* Two-column grid: image | content; price moves to second row (under title) */
+  .Menu_order .menu_card {
+    grid-template-columns: 72px 1fr;
+    grid-template-rows: auto auto; /* row 1: title, row 2: price */
+    gap: 0.6rem;
+    align-items: start;
+    padding: 0.85rem;
+    min-height: auto;
+  }
+
+  .Menu_order .menu_card img {
+    grid-column: 1 / 2;
+    grid-row: 1 / 3; /* span both rows so image stays aligned with both title and price */
+    width: 72px;
+    height: 72px;
+    border-radius: 10px;
+  }
+
+  .Menu_order .menu_card h4 {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    margin: 0;
+    font-size: 1rem;
+    white-space: normal;
+    overflow: visible;
+  }
+
+  .Menu_order .menu_card p {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+    margin-top: 0.2rem;
+    font-size: 0.95rem;
+    justify-self: start; /* left align price under the title */
+    color: var(--clr--secondary);
+    font-weight: 700;
+  }
+
+  /* remove hover lift on mobile */
+  .Menu_order .menu_card:hover { transform: none; box-shadow: none; }
+}
+
+/* Very small devices tweaks */
+@media screen and (max-width: 420px) {
+  .Menu_order .menu_card img { width: 64px; height: 64px; }
+  .Menu_order .menu_card h4 { font-size: 0.98rem; }
+  .Menu_order .menu_card p  { font-size: 0.92rem; }
 }
 
 
