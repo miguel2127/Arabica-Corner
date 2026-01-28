@@ -157,6 +157,9 @@ img {
     }
 
     .header .header_wrapper{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
         padding: 0 1rem;
     }
 
@@ -164,23 +167,24 @@ img {
         display: flex;
         flex-direction: column;
         gap: 0.5rem;
+        order: 1;
         cursor: pointer;
-        z-index: 1001;
+        z-index: 999;
     }
 
     .header .header_nav {
         position: fixed;
         top: 0;
         left: -100%;
-        width: 70%;
+        width: 55%;
         height: 100vh;
         background-color: var(--clr--tertiary);
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        gap: 4rem;
+        gap: 3rem;
         transition: left 0.4s ease;
-        z-index: 1000;
+        z-index: 999;
         margin-top: 0;
         box-shadow: 2px 0 10px rgba(0,0,0,0.5);
     }
@@ -190,6 +194,7 @@ img {
     }
 
     .header .branding img {
+      order: 2;
         height: 5rem;
         width: 5rem;
     }
@@ -765,18 +770,18 @@ img {
   }
 
   .Menu_order .menu_card img {
-    width: 84px;
-    height: 84px;
+    width: 100px;
+    height: 100px;
     border-radius: 10px;
   }
 
   .Menu_order .menu_card h4 {
-    font-size: 1rem;
+    font-size: 2.5rem;
     white-space: normal; /* allow multi-line titles on narrower screens */
   }
 
   .Menu_order .menu_card p {
-    font-size: 0.98rem;
+    font-size: 1rem;
     justify-self: end;
   }
 }
@@ -784,12 +789,12 @@ img {
 /* Mobile: stack price under title (<= 520px) for better readability */
 @media screen and (max-width: 520px) {
   .Menu_order {
-    padding: 3rem 0 4rem;
+    padding: 4rem 0 5rem;
   }
 
   .Menu_order .menu_grid {
     grid-template-columns: 1fr;
-    gap: 0.9rem;
+    gap: 1.3rem;
   }
 
   /* Two-column grid: image | content; price moves to second row (under title) */
@@ -814,7 +819,7 @@ img {
     grid-column: 2 / 3;
     grid-row: 1 / 2;
     margin: 0;
-    font-size: 1rem;
+    font-size: 2.5rem;
     white-space: normal;
     overflow: visible;
   }
@@ -823,7 +828,7 @@ img {
     grid-column: 2 / 3;
     grid-row: 2 / 3;
     margin-top: 0.2rem;
-    font-size: 0.95rem;
+    font-size: 1rem;
     justify-self: start; /* left align price under the title */
     color: var(--clr--secondary);
     font-weight: 700;
@@ -889,14 +894,14 @@ img {
     justify-content: center;
 }
 
-.about-content .logo img {
+ .about .about-content .logo img {
   object-fit: contain;
-  width: 250px;
+  width: 240px;
   height: auto;
-  margin-bottom: 3rem;
+  margin-bottom: 1rem;
 }
 
-.about-content p {
+ .about.about-content p {
     font-size: 1.8rem;
     line-height: 1.8;
     color: var(--clr--dark);
@@ -928,10 +933,10 @@ img {
 }
 
 .about .testimonial {
-    background-color: rgba(255,255,255,0.05);
+    background-color: var(--clr--tertiary);
     color: var(--clr--light);
     flex: 1 1 300px;
-    padding: 3rem;
+    padding: 1rem;
     border-radius: 1.5rem;
     text-align: left;
     box-shadow: 0 10px 30px rgba(0,0,0,0.2);
@@ -960,15 +965,40 @@ img {
 }
 
 @media screen and (max-width: 900px) {
-    .about .about-wrapper { flex-direction: column; }
-    .about .about-images { width: 100%; justify-content: center; }
-    .about .about-content { width: 100%; text-align: center; }
-    .about-content .logo img { margin: 0 auto 2rem; }
+
+    .about{
+      padding-top: 10rem;
+    }
+
+    .about .about-wrapper { 
+      flex-direction: column; 
+    }
+
+    .about .about-images { 
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      justify-content: center;
+      align-items: center;
+      width: 100%; 
+    }
+
+    .about .about-content { 
+      width: 100%; 
+      text-align: center; 
+    }
+
+    .about-content .logo img { 
+      margin: 0 auto 2rem; 
+    }
 }
 
 @media screen and (max-width: 600px) {
-    .about .about-images { flex-direction: column; }
-    .about .first-image, .about .second-image { width: 100%; margin-top: 0; }
+    .about .about-images { 
+      flex-direction: column; }
+
+    .about .first-image, .about .second-image { 
+      width: 100%; 
+      margin-top: 0; }
 }
 
 
