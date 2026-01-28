@@ -485,7 +485,7 @@ img {
 
 .Frame .collage {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);  
+    grid-template-columns: 1fr 1fr 1fr 1fr;  
     gap: 1.5rem;                               
     flex: 1.5;
 }
@@ -517,7 +517,7 @@ img {
 }
 
 .Frame .Quotes h2 {
-    font-size: 2.4rem;            
+    font-size: 2rem;            
     margin-bottom: 1.5rem;
     color: var(--clr--dark);                  
     font-weight: 800;
@@ -525,7 +525,7 @@ img {
 }
 
 .Frame .Quotes h3 {
-    font-size: 1.4rem;
+    font-size: 1rem;
     margin: 0;
     color: var(--clr--secondary);                  
     font-weight: 600;
@@ -550,7 +550,7 @@ img {
 }
 
 
-/*----------Menu Order (Refined)-----------*/
+/*----------Menu Order-----------*/
 .Menu_order {
     padding: 6rem 0 8rem 0;
     background-color: var(--clr--dark);
@@ -615,7 +615,6 @@ img {
     display: block;
 }
 
-/* Refined Grid */
 .Menu_order .menu_grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
@@ -623,7 +622,6 @@ img {
     width: 100%;
 }
 
-/* Cleaner Menu Card */
 .Menu_order .menu_card {
     display: flex;
     flex-direction: column;
